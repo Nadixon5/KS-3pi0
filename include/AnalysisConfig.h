@@ -5,10 +5,10 @@ namespace Config {
     constexpr const char* treeName = "KS_3PI0/h1";
 
     constexpr const char* mcFiles =
-        "/home/nadusia/Documents/KLOE-2_analysis/mc/*.root";
+        "/home/nadusia/UJ_Physics/master_KLOE2/KS-3pi0/DANE/mc/*.root";
 
     constexpr const char* dataFiles =
-        "/home/nadusia/Documents/KLOE-2_analysis/data/*.root";
+        "/home/nadusia/UJ_Physics/master_KLOE2/KS-3pi0/DANE/data/*.root";
 
     constexpr double maxRawCrashEnergy = 650.0;
 
